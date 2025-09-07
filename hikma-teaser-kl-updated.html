@@ -1,0 +1,260 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hikma School — Kuala Lumpur</title>
+  <meta name="description" content="A boutique K–8 micro-school in Kuala Lumpur integrating Azhar Islamic studies, IB pedagogy, Charlotte Mason living books, and the Nursi-inspired 5D science method.">
+  <link rel="icon" type="image/svg+xml" href="hikma-logo-green.svg">
+  <style>
+    :root{
+      --bg:#0f172a; --card:#111827; --text:#e5e7eb; --muted:#9ca3af;
+      --accent:#22c55e; --accent-2:#22c55e; --ring: rgba(34,197,94,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b1023 0%, #0f172a 100%);color:var(--text);font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,"Apple Color Emoji","Segoe UI Emoji";}
+    a{color:#86efac;text-decoration:none} a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #1f2937;border-radius:999px;background:#0b1120;color:var(--muted);font-size:13px}
+    header{position:sticky;top:0;background:rgba(15,23,42,.7);backdrop-filter: blur(8px);border-bottom:1px solid #1f2937;z-index:10}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    nav .brand{display:flex;align-items:center;gap:12px}
+    .brand .logo{width:36px;height:36px;display:grid;place-items:center;background:#0b1120;border:1px solid #1f2937;border-radius:8px}
+    nav .brand span{font-weight:700;letter-spacing:.3px}
+    nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+    nav a{font-size:14px;color:var(--text);opacity:.9}
+    .cta{background:var(--accent);color:#062e12;padding:10px 14px;border-radius:10px;font-weight:700;box-shadow:0 0 0 0 var(--ring);transition: box-shadow .2s ease, transform .2s ease}
+    .cta:hover{transform:translateY(-1px);text-decoration:none; box-shadow:0 0 0 6px var(--ring)}
+    .hero{padding:84px 24px 36px;border-bottom:1px solid #1f2937;background:
+      radial-gradient(800px 300px at 10% -10%, rgba(34,197,94,.15), transparent 70%),
+      radial-gradient(700px 280px at 90% -30%, rgba(34,197,94,.12), transparent 70%) }
+    .hero h1{font-size: clamp(28px, 6vw, 56px);line-height:1.05;margin:12px 0 12px}
+    .hero p{max-width:800px;font-size: clamp(16px, 2.5vw, 20px);color:var(--muted)}
+    .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .grid{display:grid;gap:20px} @media(min-width:900px){ .grid.cols-3{ grid-template-columns: repeat(3, 1fr);} .grid.cols-2{grid-template-columns: repeat(2,1fr);}}
+    section{padding:48px 24px;border-bottom:1px solid #1f2937}
+    .card{background:linear-gradient(180deg,#0b1120,#0b0f1d);border:1px solid #1f2937;border-radius:16px;padding:18px}
+    h2{font-size: clamp(22px, 3.5vw, 32px);margin:0 0 16px} h3{margin:10px 0 6px;font-size:18px}
+    .muted{color:var(--muted)} .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#86efac}
+    .list{display:grid;gap:10px} .list li{background:#0b1120;border:1px dashed #1f2937;padding:12px;border-radius:10px}
+    .highlight{border-left:3px solid var(--accent);padding-left:12px}
+    .faq details{background:#0b1120;border:1px solid #1f2937;border-radius:12px;padding:14px}
+    .faq summary{cursor:pointer;font-weight:600}
+    footer{padding:28px 24px;color:var(--muted);font-size:14px} .small{font-size:13px}
+    .inline-form{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    input, select{background:#0b1120;border:1px solid #1f2937;color:var(--text);padding:10px 12px;border-radius:10px;outline:none}
+    input:focus{box-shadow:0 0 0 6px var(--ring);border-color:#22c55e}
+    .btn{background:#86efac;color:#00180a;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;display:inline-block}
+    .note{font-size:12px;color:var(--muted)} .tag{display:inline-block;border:1px solid #1f2937;border-radius:8px;padding:4px 8px;font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <div class="brand">
+        <div class="logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" aria-label="Hikma School logo (green)">
+  <!-- World circle -->
+  <circle cx="90" cy="90" r="72" fill="none" stroke="#22c55e" stroke-width="2" opacity="0.55"/>
+  <!-- Incoming knowledge dots -->
+  <g fill="#22c55e" opacity="0.9">
+    <circle cx="26" cy="90" r="3"/>
+    <circle cx="49" cy="40" r="3"/>
+    <circle cx="131" cy="40" r="3"/>
+    <circle cx="154" cy="90" r="3"/>
+    <circle cx="49" cy="140" r="3"/>
+    <circle cx="131" cy="140" r="3"/>
+  </g>
+  <!-- 8-point star -->
+  <g transform="translate(90,90)">
+    <polygon points="0,-28 8,-8 28,0 8,8 0,28 -8,8 -28,0 -8,-8" fill="none" stroke="#22c55e" stroke-width="3"/>
+    <polygon points="0,-20 6,-6 20,0 6,6 0,20 -6,6 -20,0 -6,-6" fill="#0b1120" stroke="#22c55e" stroke-width="2"/>
+  </g>
+  <!-- Rays -->
+  <g stroke="#22c55e" stroke-width="2" opacity="0.6">
+    <line x1="26" y1="90" x2="66" y2="90"/>
+    <line x1="49" y1="40" x2="78" y2="69"/>
+    <line x1="131" y1="40" x2="102" y2="69"/>
+    <line x1="154" y1="90" x2="114" y2="90"/>
+    <line x1="49" y1="140" x2="78" y2="111"/>
+    <line x1="131" y1="140" x2="102" y2="111"/>
+  </g>
+  <!-- Book -->
+  <g transform="translate(90,120)">
+    <path d="M-42,8 q20,-10 42,0 q22,-10 42,0 l0,16 q-22,-10 -42,0 q-22,-10 -42,0 z" fill="#111827" stroke="#22c55e" stroke-width="2"/>
+  </g>
+  <!-- Leaf/Flame -->
+  <path d="M90,96
+           C 92,88 104,80 106,68
+           C 108,56 100,52 96,56
+           C 92,60 96,70 90,76
+           C 84,70 88,60 84,56
+           C 80,52 72,56 74,68
+           C 76,80 88,88 90,96 Z"
+        fill="#22c55e" opacity="0.95"/>
+</svg>
+</div>
+        <span>Hikma School</span>
+      </div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pillars">Pillars</a></li>
+        <li><a href="#pilot">Pilot</a></li>
+        <li><a class="cta" href="https://forms.gle/hikmaKL" target="_blank" rel="noopener">Register Interest</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="pill">Launching Soon • Kuala Lumpur</span>
+      <h1>Where <em>deen</em> meets deep learning.</h1>
+      <p>A boutique, family-first K–8 micro-school in Kuala Lumpur integrating Azhar Islamic studies with IB pedagogy, Charlotte Mason’s living books, balanced technology habits, and the Nursi-inspired 5D method for wonder-filled science.</p>
+      <div class="badges">
+        <span class="tag">Ages 2–12 (Pilot)</span>
+        <span class="tag">Arabic & Qur’an memorisation</span>
+        <span class="tag">IB-aligned pedagogy</span>
+        <span class="tag">Classical + Charlotte Mason</span>
+        <span class="tag">Tech-light by design</span>
+      </div>
+      <div class="inline-form">
+        <a class="btn" href="https://forms.gle/hikmaKL" target="_blank" rel="noopener">Open Application Form</a>
+        <a class="btn" href="#pillars">See How It Works</a>
+      </div>
+      <p class="note">Limited seats for the 4-week Hikma Pilot. Priority given to siblings and founding families.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container grid cols-2">
+      <div class="card">
+        <span class="kicker">Why Hikma</span>
+        <h2>Rooted in tradition, designed for today.</h2>
+        <p class="muted">Hikma School blends time-tested Islamic scholarship with modern pedagogy. We emphasise fluency in Arabic, Qur’an memorisation with understanding, and habits of attention through living books—while training children to use technology as a tool, not a crutch.</p>
+        <ul class="list">
+          <li><strong>Azhar Islamic Studies:</strong> Arabic, tajwīd, ḥifẓ with tarbiyah and adab.</li>
+          <li><strong>IB Integration:</strong> Inquiry-based units mapped to IB learner profiles.</li>
+          <li><strong>Living Books:</strong> Charlotte Mason & classical narration, copywork, and nature study.</li>
+          <li><strong>Balanced Tech:</strong> Handwork, labs, and outdoor time first; screens, when purposeful.</li>
+          <li><strong>Nursi 5D Science:</strong> Awe, design, ethics, utility, and stewardship integrated into STEM.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="kicker">The Fit</span>
+        <h2>Built for families like yours</h2>
+        <p class="muted">Strong parent partnership and practical rhythms that work for real households.</p>
+        <div class="highlight">
+          <p><strong>Location:</strong> Kuala Lumpur (pilot site)</p>
+          <p><strong>Hours:</strong> 8:30–2:30 (core), clubs till 4:30</p>
+          <p><strong>Uniform:</strong> Modest, simple, movement-friendly</p>
+          <p><strong>Meals:</strong> Healthy, halal, nut-aware</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pillars">
+    <div class="container">
+      <span class="kicker">Program Pillars</span>
+      <h2>Six strands woven into one tapestry</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Azhar Islamic Studies</h3>
+          <p class="muted">Daily Arabic, Qur’an with tajwīd, sīrah & akhlāq—guided by Azhar-inspired scope & sequence.</p>
+        </div>
+        <div class="card">
+          <h3>IB-Aligned Inquiry</h3>
+          <p class="muted">Transdisciplinary units, projects, and reflections aligned to IB learner profiles.</p>
+        </div>
+        <div class="card">
+          <h3>Charlotte Mason & Classical</h3>
+          <p class="muted">Living books, narration, copywork, recitation, nature journaling, and handicrafts.</p>
+        </div>
+        <div class="card">
+          <h3>Balanced Technology</h3>
+          <p class="muted">Intentional, minimal screens; handwriting, lab notebooks, and outdoor exploration first.</p>
+        </div>
+        <div class="card">
+          <h3>Nursi-Inspired 5D Science</h3>
+          <p class="muted">Science taught with awe, design-thinking, ethics, usefulness, and stewardship.</p>
+        </div>
+        <div class="card">
+          <h3>Family Partnership</h3>
+          <p class="muted">Weekly parent circles, home-habits guidance, and simple, device-light assignments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pilot">
+    <div class="container grid cols-2">
+      <div class="card">
+        <span class="kicker">The Hikma Pilot</span>
+        <h2>4-Week Launch Sprint</h2>
+        <ol class="list">
+          <li><strong>Week 1:</strong> Orientation, baseline assessments, rhythm training, parent onboarding.</li>
+          <li><strong>Week 2:</strong> First integrated unit (Arabic + Nature + Science “Signs & Seasons”).</li>
+          <li><strong>Week 3:</strong> Living books + narration exhibition; Qur’an progress check.</li>
+          <li><strong>Week 4:</strong> Community showcase, feedback loops, founding family decisions.</li>
+        </ol>
+        <p class="muted small">Operating on a lean budget (~USD 20k). Seeking venue partners and founding donors in KL.</p>
+      </div>
+      <div class="card">
+        <span class="kicker">Admissions</span>
+        <h2>Founding Cohort (Limited)</h2>
+        <ul class="list">
+          <li>Ages 2–12 for pilot</li>
+          <li>Sibling priority, values alignment interview</li>
+          <li>Sliding-scale tuition for pilot; scholarships considered</li>
+          <li>Parent partnership agreement required</li>
+        </ul>
+        <p class="muted">We’re building slowly and intentionally. If you believe in this vision, we’d love to meet you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply">
+    <div class="container">
+      <span class="kicker">Register Interest</span>
+      <h2>Become a founding family</h2>
+      <p class="muted">Fill out the short form and we’ll reach out with next steps. No fees or commitments for the pilot application.</p>
+      <a class="btn" href="https://forms.gle/hikmaKL" target="_blank" rel="noopener">Go to Google Form</a>
+      <p class="note">Replace this placeholder link with your actual Google Form URL.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="container grid cols-2">
+      <details class="card">
+        <summary>Is Hikma affiliated with Al-Azhar or IB?</summary>
+        <p class="muted">We are informed by Azhar curricula and aligned to IB pedagogy, but the pilot is an independent initiative while formal affiliations are explored.</p>
+      </details>
+      <details class="card">
+        <summary>How “tech-light” is the program?</summary>
+        <p class="muted">In the pilot, students primarily use analog tools. Devices appear for specific research or creative publishing at older ages.</p>
+      </details>
+      <details class="card">
+        <summary>Where in Kuala Lumpur will the pilot run?</summary>
+        <p class="muted">Final venue is being confirmed; we are engaging family-friendly neighbourhood options with access to green spaces and transit.</p>
+      </details>
+      <details class="card">
+        <summary>How can I help?</summary>
+        <p class="muted">We are seeking a modest venue partner in KL, starter library donations (living books), science kits, and founding scholarships.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div>© <span id="y"></span> Hikma School. All rights reserved.</div>
+    <div class="small">This is a teaser site. Information subject to refinement after the pilot.</div>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</footer>
+</body>
+</html>
